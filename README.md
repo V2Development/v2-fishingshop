@@ -31,13 +31,13 @@ Make sure all dependencies are properly installed and started before this script
 
 Download or clone this resource into your resources folder.
 
-Ensure the folder name is v2-fishing-shop (or similar, no spaces).
+Ensure the folder name is v2-fishingshop (or similar, no spaces).
 
 Add the following to your server.cfg:
 
 ensure ox_lib
 ensure ox_target
-ensure v2-fishing-shop
+ensure v2-fishingshop
 
 ⚙️ Configuration
 
@@ -68,5 +68,6 @@ Works best when combined with a fishing script (catching system).
 Script is built with optimization in mind.
 
 📜 License
+
 
 This script is free to use and modify for your RedM server. Please do not resell.
